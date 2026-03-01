@@ -1,0 +1,8 @@
+Flask
+Flask-CORS
+SQLAlchemy
+alembic
+pydantic
+pytest
+python-dotenv
+psycopg2-binary

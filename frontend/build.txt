@@ -1,0 +1,29 @@
+
+> frontend@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 2201 modules transformed.
+[31m✗[39m Build failed in 3.82s
+[31merror during build:
+[31msrc/App.jsx (15:39): "deleteProject" is not exported by "src/api/projects.js", imported by "src/App.jsx".[31m
+file: [36mD:/Project_Tracker/leanboard/frontend/src/App.jsx:15:39[31m
+[33m
+13: 
+14: // API
+15: import { fetchProjects, createProject, deleteProject, fetchProjectById } from './api/projects'
+                                           ^
+16: import { fetchTasks, createTask, updateTaskStatus, deleteTask } from './api/tasks'
+17: import { fetchAISuggestions } from './api/ai'
+[31m
+    at getRollupError (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/parseAst.js:402:41)
+    at error (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/parseAst.js:398:42)
+    at Module.error (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:17040:16)
+    at Module.traceVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:17452:29)
+    at ModuleScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:15070:39)
+    at FunctionScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at FunctionBodyScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at ReturnValueScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at FunctionBodyScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at BlockScope.findVariable (file:///D:/Project_Tracker/leanboard/frontend/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)[39m

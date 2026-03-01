@@ -1,0 +1,26 @@
+# Python
+backend/venv/
+backend/.env
+backend/leanboard.db
+backend/__pycache__/
+backend/**/*.pyc
+**/*.pyc
+**/__pycache__/
+
+# Pytest
+backend/.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Logs / Reports
+frontend/eslint-report.json
+frontend/lint_output.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
